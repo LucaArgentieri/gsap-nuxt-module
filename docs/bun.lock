@@ -5,8 +5,8 @@
     "": {
       "name": "gsap-nuxt-module-docs",
       "dependencies": {
-        "@fontsource/geist-mono": "^5.2.6",
-        "@fontsource/public-sans": "^5.2.7",
+        "@fontsource/geist-mono": "^6.0.0",
+        "@fontsource/public-sans": "^6.0.0",
         "@iconify-json/lucide": "^1.2.147",
         "@iconify-json/simple-icons": "^1.2.100",
         "@iconify-json/vscode-icons": "^1.2.92",
@@ -171,9 +171,9 @@
 
     "@floating-ui/vue": ["@floating-ui/vue@2.0.1", "", { "dependencies": { "@floating-ui/dom": "^1.8.0", "@floating-ui/utils": "^0.2.12" }, "peerDependencies": { "vue": ">=3.3.0" } }, "sha512-043dyEKD9TDSfz080YH2vobubgg+NIo/9Fw4RAl7sEMpD8Am1DNrrSTl/GpMBjyGHoD/FbJY2QLawY+HSQsEIA=="],
 
-    "@fontsource/geist-mono": ["@fontsource/geist-mono@5.3.0", "", {}, "sha512-UtJ1BBBCVpMYdIcW7nEB45UAoAw5M53ZXs2t0ciPW+IokuAAIc56M8+kW5tXbRJCTpDw4XTtU7proT6NdQAHTg=="],
+    "@fontsource/geist-mono": ["@fontsource/geist-mono@6.0.2", "", {}, "sha512-SRbgnsTvplfbORqJQguWlQmSpMRq5Gobc/sGwUWimwuedLikJ78iJVXFI7D/2AO28TAm422kToaX4bGhTeHgFg=="],
 
-    "@fontsource/public-sans": ["@fontsource/public-sans@5.3.0", "", {}, "sha512-kjODI0S3zdv0mBYCIQ8TbBayaiqszpc2UbhJiO3bjIqVVXzcWfHSt2o3WBCLOY3juaGaQoy4MoWCcgmfI5hCuA=="],
+    "@fontsource/public-sans": ["@fontsource/public-sans@6.0.2", "", {}, "sha512-AonFgkKHO/HuKfi2/BO4Kij9oKZ53hQfMj2qcqeKuXeqzzywNPFmGhz0M67Cn2Bf18bnhewEhfOL22Zfa3yITA=="],
 
     "@hono/node-server": ["@hono/node-server@1.19.9", "", { "peerDependencies": { "hono": "^4" } }, "sha512-vHL6w3ecZsky+8P5MD+eFfaGTyCeOHUIFYMGpQGbrBTSmNNoxv0if69rEZ5giu36weC5saFuznL411gRX7bJDw=="],
 
